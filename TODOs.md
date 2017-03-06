@@ -1,0 +1,2 @@
+- propagate filter for _DirLoader  
+- manage empty generator
