@@ -1,2 +1,4 @@
 - propagate filter for _DirLoader  
 - manage empty generator
+- compat python 3
+- coverage + lint
